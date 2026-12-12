@@ -1,5 +1,7 @@
 # Lei nº 7.210, de 1984 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 7.210, de 11 de julho de 1984 (institui a Lei de Execução Penal) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-7210-1984-Execucao-Penal/
